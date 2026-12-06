@@ -29,11 +29,9 @@ jobs:
           
       - name: Install dependencies
         run: npm ci
-        working-directory: ./studyspark
         
       - name: Build
         run: npm run build
-        working-directory: ./studyspark
         
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
